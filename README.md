@@ -28,4 +28,5 @@ The domain model and software architecture will emerge progressively as the unde
 
 ### Primary Reference
 
-- Barr, A., & Feigenbaum, E. A. (Eds.). *The Handbook of Artificial Intelligence*.
+- Barr, A., & Feigenbaum, E. A. (Eds.). *The Handbook of Artificial Intelligence*. Volume 1.
+  - [Internet Archive — The Handbook of Artificial Intelligence](https://archive.org/details/handbookofartific01barr/page/21/mode/1up)
