@@ -23,3 +23,9 @@ The project will evolve incrementally, combining:
 The development process will be guided by theoretical study, domain exploration, modeling, implementation, and experimentation.
 
 The domain model and software architecture will emerge progressively as the understanding of the problem evolves.
+
+## References
+
+### Primary Reference
+
+- Barr, A., & Feigenbaum, E. A. (Eds.). *The Handbook of Artificial Intelligence*.
